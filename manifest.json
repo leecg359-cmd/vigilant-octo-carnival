@@ -1,0 +1,25 @@
+{
+  "name": "우리가게앱",
+  "short_name": "우리가게앱",
+  "description": "호프·펍 실전 레시피·프랩·발주·365캘린더·S펜메모 올인원 매니저",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
